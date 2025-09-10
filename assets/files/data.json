@@ -1,0 +1,90 @@
+{
+  "urunler": [
+    {
+      "id": 1,
+      "kategori": 1,
+      "isim": "Kiraz",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 2,
+      "kategori": 1,
+      "isim": "Elma",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 4,
+      "kategori": 1,
+      "isim": "Cennet Hurması",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 5,
+      "kategori": 2,
+      "isim": "Dolma",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 6,
+      "kategori": 2,
+      "isim": "Menemen",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 7,
+      "kategori": 1,
+      "isim": "Erik",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 8,
+      "kategori": 2,
+      "isim": "Omlet",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 9,
+      "kategori": 1,
+      "isim": "Çağla",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 15,
+      "kategori": 2,
+      "isim": "Cacık",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 16,
+      "kategori": 3,
+      "isim": "Süt",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 19,
+      "kategori": 3,
+      "isim": "Çay",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    },
+    {
+      "id": 20,
+      "kategori": 3,
+      "isim": "Limonata",
+      "resim": "https://images.unsplash.com/photo-1589927986089-35812388d1f4"
+    }
+  ],
+  "kategoriler": [
+    {
+      "id": 1,
+      "isim": "Meyveler"
+    },
+    {
+      "id": 2,
+      "isim": "Yemekler"
+    },
+    {
+      "id": 3,
+      "isim": "İçecekler"
+    }
+  ]
+}
